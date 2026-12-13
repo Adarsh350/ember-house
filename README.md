@@ -2,7 +2,7 @@
 
 Immersive hospitality site lit by floating lanterns.
 
-**Live:** https://iyara-demo-lanterns.vercel.app
+**Live:** https://ember-house-three.vercel.app
 
 An immersive, multisensory single-page site: generative canvas visuals, scroll-driven scenes and an optional Web Audio soundscape (off by default, toggled from the nav). It is built with no framework and no build step, as a single `index.html`.
 
